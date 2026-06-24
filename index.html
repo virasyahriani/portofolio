@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Vira Syahriani</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    padding:20px;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    background:white;
+    border:2px solid #ddd;
+}
+
+.header{
+    background:#3498db;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.header img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:4px solid white;
+    margin-bottom:10px;
+}
+
+.content{
+    display:flex;
+}
+
+.sidebar{
+    width:30%;
+    background:#f1c40f;
+    padding:20px;
+}
+
+.sidebar ul{
+    list-style-type:square;
+    padding-left:20px;
+}
+
+.sidebar li{
+    margin-bottom:15px;
+}
+
+.sidebar a{
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.sidebar a:hover{
+    color:blue;
+}
+
+.main{
+    width:70%;
+    background:#c97b7b;
+    color:white;
+    padding:20px;
+    min-height:500px;
+}
+
+.konten{
+    display:none;
+}
+
+.konten h2{
+    margin-bottom:10px;
+}
+
+.konten p,
+.konten li{
+    margin-bottom:10px;
+    line-height:1.6;
+}
+
+.footer{
+    background:#2ec4b6;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <img src="profil vira/foto vira.jpg.jpg" alt="Foto Profil">
+        <h1>Vira Syahriani</h1>
+        <p>Mahasiswi Sistem Informasi</p>
+    </div>
+    <div class="content">
+
+        <!-- Menu -->
+        <div class="sidebar">
+            <ul>
+                <li><a onclick="showContent('profil')">Profil</a></li>
+                <li><a onclick="showContent('pendidikan')">Riwayat Pendidikan</a></li>
+                <li><a onclick="showContent('organisasi')">Riwayat Organisasi</a></li>
+                <li><a onclick="showContent('pekerjaan')">Riwayat Pekerjaan</a></li>
+                <li><a onclick="showContent('karya')">Karya Tulis / Produk</a></li>
+            </ul>
+        </div>
+
+        <!-- Konten -->
+        <div class="main">
+
+            <div id="profil" class="konten">
+                <h2>Profil</h2>
+                <p>Nama: Vira Syariani<br>
+                Tempat, Tgl Lahir: Mersam, 27 November 2007<br>
+                Program Studi: Sistem Informasi<br>
+                Minat: Basis Data, Analisis Data, Keamanan Sistem</p>
+
+            </div>
+
+            <div id="pendidikan" class="konten">
+                <h2>Riwayat Pendidikan</h2>
+                <ul>
+                    <p>• TK Dharma Wanita<br>
+                • SD Negeri 68 Batang Hari<br>
+                • SMP Negeri 5 Batang Hari<br>
+                • SMA Negeri 4 Batang Hari<br>
+                • UIN Sultan Thaha Saifuddin Jambi — S1 Sistem Informasi (Lulus 2028)</p>
+                </ul>
+            </div>
+
+            <div id="organisasi" class="konten">
+                <h2>Riwayat Organisasi</h2>
+                <ul>
+                   <p>• Sekretaris Himpunan Mahasiswa SI (2026‑2027)<br>
+                • Koordinator Divisi pelatihan — Komunitas Program Kampus (2027—2028) <br>
+                • Relawan Pengajar Literasi Digital Untuk Remaja</p>
+                </ul>
+            </div>
+
+            <div id="pekerjaan" class="konten">
+                <h2>Riwayat Pekerjaan</h2>
+                <ul>
+                    <p>• Magang Pengelola Basis Data — Dinas Kominfo provinsi Jambi (2027)<br>
+                • Pengembang & Administrator Basis Data — PT Bank Pembangunan Daerah Provinsi Jambi (2028‑2030)<br>
+                • Analis Sistem & Data — Dinas Kesehatan DKI Jakarta (2030‑sekarang)</p>
+                </ul>
+            </div>
+
+            <div id="karya" class="konten">
+                <h2>Karya Tulis / Produk</h2>
+                <ul>
+                   <p>• Sistem Informasi Inventaris Barang<br>
+                • Aplikasi Pengolahan Data Penduduk<br>
+                • Artikel: “Peran Wanita Dalam Dunia Teknologi dan Pemrograman”<br>
+                • Laporan Analisis Data Kegiatan Masyarakat</p>
+                </ul>
+
+                <br>
+
+                <h2>Target 5 Tahun Mendatang</h2>
+                <p>5 Tahun kedepan saya sudah lulus sarjana Sistem Informasi dan bekerja sebagai pengembang perangkat lunak yang andal, menguasai pembuatan aplikasi berbasis web, serta pengelolaan basis data.</p>
+            <br>
+            <p>Selain bekerja, saya aktif mendorong dan mendampingi siswi yang ingin belajar teknolgi dan pemrograman, agar semakin banyak tenga ahli perempuan di bidang IT. </p>
+            <br>
+            <p>Cita-cita saya adalah menjadi pengembang yang tidak hanya cakap teknis, tetapi juga mampu menciptakan solusi teknologi yang ramah, bermanfaat, dan inklusif bagi masyarakat luas.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Motto -->
+    <div class="footer">
+        “Teliti dalam data, teguh dalam prinsip, terus belajar demi kemajuan.”
+    </div>
+
+</div>
+
+<script>
+function showContent(id){
+
+    let konten = document.getElementsByClassName("konten");
+
+    for(let i = 0; i < konten.length; i++){
+        konten[i].style.display = "none";
+    }
+
+    document.getElementById(id).style.display = "block";
+}
+</script>
+
+</body>
+</html>
